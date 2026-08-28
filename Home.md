@@ -5,3 +5,5 @@ Welcome to the stm-markov-proxy wiki!
 [[Manifest|manifest]]
 
 [[Second approach| second approach]]
+
+[[Project Glossary|Glossary]]
